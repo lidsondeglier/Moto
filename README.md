@@ -2,6 +2,9 @@
 
 React + TypeScript + Tailwind + Supabase. PWA, mobile first.
 
+## Banco de dados
+Rode no SQL Editor do Supabase, na ordem: `supabase/migrations/001_perfis.sql` e `002_perfil_motos_fotos.sql`.
+
 ## Rodar localmente
 1. `npm install`
 2. Copie `.env.example` para `.env` e preencha (Supabase > Project Settings > API: Project URL e anon public key).
